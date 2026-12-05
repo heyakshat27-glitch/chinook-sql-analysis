@@ -1,5 +1,4 @@
 # chinook-sql-analysis
-# Chinook Music Store: SQL Business Analysis
 
 ## Business Problem
 Chinook is a digital music store. Management wants to understand where revenue comes from, who the best customers are, which genres sell, how revenue changes over time, and how sales reps perform. This project answers those questions using SQL.
